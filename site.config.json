@@ -1,0 +1,44 @@
+{
+  "_README": "上线前必改清单见 site/_LAUNCH_CHECKLIST.md。所有含 __ 占位符的值都要替换成真实值。",
+  "brand": {
+    "name": "Palette Studio",
+    "shortName": "Palette Studio",
+    "tagline": "Beautiful color palettes, one keystroke away",
+    "description": "Free browser-based color palette generator with harmony modes, locking, HEX/RGB/HSL export, WCAG contrast checker and image color extraction.",
+    "twitterHandle": "",
+    "ogImage": "assets/img/logo.svg",
+    "logoSvg": "assets/img/logo.svg"
+  },
+  "site": {
+    "url": "https://coolors-studio.pages.dev",
+    "localePrefix": false,
+    "defaultLocale": "en-US",
+    "activeLocales": ["en-US"],
+    "themeStorageKey": "coolors-theme"
+  },
+  "adsense": {
+    "publisherId": "",
+    "enabled": false,
+    "_note": "enabled=false 时不注入广告脚本。开通后填入 pub- 开头 ID 并置 true。"
+  },
+  "affiliate": {
+    "_note": "托管/设计工具 Affiliate 链接待老板提供真实值后填入，当前全部为站内链接。",
+    "links": []
+  },
+  "legal": {
+    "companyName": "",
+    "registeredAddress": "",
+    "contactEmail": ""
+  },
+  "pricing": {
+    "currency": "USD",
+    "proMonthly": 5,
+    "proYearly": 3,
+    "freeSavedPalettes": 10
+  },
+  "seo": {
+    "jsonLd": true,
+    "hreflang": false,
+    "superellipse": false
+  }
+}
